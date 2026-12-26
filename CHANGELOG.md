@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [3.0.8](https://github.com/edycutjong/BagOS/compare/v3.0.7...v3.0.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** clear critical and patchable high advisories ([#53](https://github.com/edycutjong/BagOS/issues/53)) ([0bd8a24](https://github.com/edycutjong/BagOS/commit/0bd8a24963f24d9cca0d83110779ea9f1315bbbc))
+
 ## [3.0.7](https://github.com/edycutjong/BagOS/compare/v3.0.6...v3.0.7) (2026-09-25)
 
 
